@@ -6,14 +6,9 @@ import { useEffect, useRef, useState } from 'react'
 import { Chat } from '../chat/Chat'
 
 import { clearHistory } from '../../services/history/clearHistory'
+import type { MessageProps } from '../../@types/message'
 interface SideBarProps {
   messages: MessageProps[]
-}
-interface MessageProps {
-  sender: string
-  message: string
-  id: number
-  timestamp: string
 }
 
 export function SideBar({ messages }: SideBarProps) {

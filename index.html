@@ -6,8 +6,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Amadeus</title>
   </head>
+
   <body>
     <div id="root"></div>
+
+    <!-- 1) Cubism Core -->
+    <script src="/live2d/live2dcubismcore.min.js"></script>
+
+    <!-- 2) PIXI GLOBAL -->
+    <script src="https://unpkg.com/pixi.js@7/dist/pixi.min.js"></script>
+
+    <!-- 3) pixi-live2d plugin attaches to window.PIXI -->
+    <script src="https://unpkg.com/pixi-live2d-display/dist/cubism4.min.js"></script>
+
+    <!-- 4) Your app -->
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

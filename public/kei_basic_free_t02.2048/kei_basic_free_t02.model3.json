@@ -1,0 +1,29 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "kei_basic_free_t02.moc3",
+		"Textures": [
+			"texture_00.png"
+		],
+		"Physics": "kei_basic_free_t02.physics3.json",
+		"DisplayInfo": "kei_basic_free_t02.cdi3.json",
+		"MotionSync": "kei_basic_free_t02.motionsync3.json"
+	},
+	"Groups": [
+		{
+			"Target": "Parameter",
+			"Name": "EyeBlink",
+			"Ids": [
+				"ParamEyeLOpen",
+				"ParamEyeROpen"
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Name": "LipSync",
+			"Ids": [
+				"ParamMouthOpenY"
+			]
+		}
+	]
+}

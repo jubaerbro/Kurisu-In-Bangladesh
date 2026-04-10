@@ -1,6 +1,3 @@
-export interface ChatProps {
-  message: string
-  sender: string
-  id?: number
-  timestamp?: string
-}
+import type { MessageProps } from './message'
+
+export type ChatProps = MessageProps
